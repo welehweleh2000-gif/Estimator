@@ -1,0 +1,8 @@
+{
+  "name": "Generator BQ \u0026 RAB GAS(Simple Style) ",
+  "description": "Aplikasi penyusunan BQ (Bill of Quantities) dan RAB konstruksi berbasis AI dengan analisis deskripsi proyek, visual gambar kerja, breakdown perhitungan volume, dan ekspor Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
